@@ -2,19 +2,19 @@
 Sample ecommerce website
 
 # Tecnology stack
-Java 8+ </br>
-Spring Boot </br> 
-Microservices </br>
-MongoDB </br>
-Docker </br>
-Kubernetes </br>
+* Java 8+
+* Spring Boot 
+* Microservices
+* MongoDB
+* Docker
+* Kubernetes
 
 # Phase 1
-Create basic project structure for the following modules </br>
-User Management </br>
-Product Management </br>
-Cart module </br>
-Payment module </br>
-Delivery management </br>
+Create basic project structure for the following modules
+* Customer Management
+* Product Management
+* Cart module 
+* Payment module 
+* Delivery management
 
 
